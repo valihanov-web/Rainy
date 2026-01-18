@@ -86,3 +86,18 @@ animation:  animate 2s linear infinite;
         transform: translateY(360px) scaleY(0) scaleX(15);
     }
 }
+
+.card h1{
+    position: relative;
+    bottom: 130px;
+}
+
+.card p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        position: relative;
+    bottom: 120px;
+    color: white;
+    font-size: 25px;
+}
